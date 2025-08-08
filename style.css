@@ -1,0 +1,67 @@
+body{
+    background-color:rgb(3, 247, 145);
+}
+div{
+    margin: 25px;
+}
+.container{
+    font-style: oblique;
+    font-family:cursive ;
+    color: white;
+    border: 1px solid black;
+    width: 300px;
+    margin: 100px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 50px;
+    padding-left: 50px;
+    border-radius: 20px;
+    background-color:rgb(17,17,17);
+}
+.head{
+    font-size: larger;
+    font-weight: bold;
+}
+.btn{
+    color:rgb(34, 34, 34);
+    background-color:rgb(28, 241, 124);
+    width:150px;
+    margin:20px;
+    border-radius:50px;
+    padding:10px;
+    font-size: larger;
+}
+.email{
+    margin-bottom:30px;
+    margin: 10px;
+    padding-bottom: 20px;
+    padding-top: 10px;
+    
+}
+.pass{
+    margin-bottom:30px;
+    margin: 10px;
+    padding-bottom: 20px;
+    
+}
+.cpass{
+    margin-bottom:30px;
+    margin: 10px;
+}
+.name{
+    margin-bottom:30px; 
+    margin: 10px;
+    padding-bottom: 20px;
+    padding-top:30px ;
+    
+}
+.inline{
+    border: none;
+    border-bottom:1px solid black;
+    outline:none;
+    background: transparent;
+}
+a{
+    color: white;
+    text-decoration: none;
+}
